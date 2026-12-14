@@ -1,29 +1,30 @@
 /**
  * Profile and Portfolio Data Configuration
  * Centralized personal information, navigation, and contact links.
- * All unknown or placeholder URLs are set to empty strings so no fake details appear publicly.
+ * Grounded in verified resume and project details.
  */
 
 export const profileData = {
   // Brand & Identity
   brand: {
     name: "Rashed",
-    fullName: "Rashedul Alam Rashed",
-    title: "Aspiring Frontend Developer",
-    statusText: "Open to learning & opportunities",
-    location: "Bangladesh",
+    fullName: "Rashedul Alam",
+    title: "Full-Stack Web Developer",
+    statusText: "Open to Full-Stack Developer roles",
+    location: "Cumilla, Bangladesh",
   },
 
   // Hero Section Copy
   hero: {
     introLabel: "HELLO, I'M",
-    fullName: "Rashedul Alam Rashed",
-    role: "Aspiring Frontend Developer",
+    fullName: "Rashedul Alam",
+    role: "Full-Stack Web Developer",
+    tagline: "End-to-End Web Applications",
     shortBio:
-      "Passionate about building responsive, modern, and accessible web experiences. Currently deepening my frontend foundations and building real-world applications with React and Next.js.",
+      "Full-Stack Developer with hands-on experience building responsive, reliable web applications using React, Next.js, TypeScript, Node.js, Express.js, and MongoDB—covering frontend interfaces, REST APIs, authentication, and payment integrations.",
     image: {
       src: "/images/profile.png",
-      alt: "Portrait of Rashedul Alam Rashed",
+      alt: "Portrait of Rashedul Alam",
     },
   },
 
@@ -31,17 +32,18 @@ export const profileData = {
   about: {
     title: "About Me",
     introduction:
-      "My name is Rashedul Alam Rashed. I am an aspiring frontend developer from Bangladesh. I am learning web development and building real projects to improve my skills and deepen my practical understanding.",
+      "I'm Rashedul Alam, a Full-Stack Web Developer from Cumilla, Bangladesh, focused on building complete, user-focused web applications from interface to database.",
     focus:
-      "My current focus includes JavaScript, React, Next.js, responsive UI development, and modern web technologies. I enjoy translating ideas into clean, usable interfaces that work smoothly across all screen sizes.",
+      "I work across the modern MERN and Next.js stack—developing responsive UIs with React, Next.js, TypeScript, and Tailwind CSS alongside RESTful backend APIs with Node.js, Express.js, and MongoDB.",
     longTermGoal:
-      "My long-term goal is to become a full-stack web developer, expanding from high-quality user interfaces into robust backend architectures and scalable full-stack applications.",
+      "From role-based dashboards and protected routes to authentication with Better Auth and online payments with Stripe, I enjoy engineering reliable end-to-end solutions that solve real-world problems.",
     details: [
-      { label: "Name", value: "Rashedul Alam Rashed" },
-      { label: "Location", value: "Bangladesh" },
-      { label: "Primary Focus", value: "Frontend Web Development" },
-      { label: "Core Stack", value: "React, Next.js, JavaScript, Tailwind CSS" },
-      { label: "Goal", value: "Full-Stack Web Development" },
+      { label: "Name", value: "Rashedul Alam" },
+      { label: "Role", value: "Full-Stack Web Developer" },
+      { label: "Location", value: "Cumilla, Bangladesh" },
+      { label: "Frontend", value: "React, Next.js, TypeScript, Tailwind CSS" },
+      { label: "Backend & DB", value: "Node.js, Express.js, MongoDB, REST APIs" },
+      { label: "Auth & Payments", value: "Better Auth, JWT, Stripe Checkout" },
     ],
   },
 
@@ -55,8 +57,8 @@ export const profileData = {
 
     // Resume Configuration
     resume: {
-      url: "", // e.g. "/resume.pdf"
-      isAvailable: false,
+      url: "https://drive.google.com/file/d/1gXNC6Qx2yu36rApWTc4xt8ABUnpxC9fh/view?usp=sharing",
+      isAvailable: true,
       placeholderMessage:
         "My updated resume is currently being finalized. In the meantime, explore my projects below or get in touch!",
     },
@@ -73,26 +75,24 @@ export const profileData = {
   ],
 
   // Social Links
-  // Leave empty strings until real profile URLs are supplied; links will only render when configured.
   socialLinks: [
     {
       name: "GitHub",
-      url: "https://github.com/rasheduldev", // e.g. "https://github.com/your-username"
+      url: "https://github.com/rasheduldev",
       ariaLabel: "Visit Rashedul's GitHub profile",
     },
     {
       name: "LinkedIn",
-      url: "https://www.linkedin.com/in/rashedul-alam-rashed/", // e.g. "https://linkedin.com/in/your-username"
+      url: "https://www.linkedin.com/in/rashedul-alam-rashed/",
       ariaLabel: "Visit Rashedul's LinkedIn profile",
     },
   ],
 
-  // Contact Information
-  // Leave empty strings until real contact details are configured.
+  // Contact Information (email & social only as requested)
   contactInfo: {
-    email: "rashedulalam2k04@gmail.com", // e.g. "rashed@example.com"
-    phone: "", // e.g. "+8801XXXXXXXXX"
-    whatsapp: "", // e.g. "https://wa.me/8801XXXXXXXXX"
-    location: "Bangladesh",
+    email: "rashedulalam2k04@gmail.com",
+    phone: "",
+    whatsapp: "",
+    location: "Cumilla, Bangladesh",
   },
 };

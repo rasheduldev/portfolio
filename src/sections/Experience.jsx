@@ -12,7 +12,7 @@ export default function Experience() {
     <section
       id="experience"
       aria-labelledby="experience-heading"
-      className="scroll-mt-24 py-16 sm:py-20 lg:py-24 relative bg-[#F7F5EF]"
+      className="scroll-mt-18 sm:scroll-mt-20 py-10 sm:py-14 lg:py-16 relative bg-[#F7F5EF]"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
@@ -21,11 +21,11 @@ export default function Experience() {
           description="Career journey, software development roles, and professional contributions."
         />
 
-        <div className="max-w-3xl space-y-6">
+        <div className="max-w-3xl space-y-5">
           {experienceList.map((item) => (
             <div
               key={item.id}
-              className="p-6 sm:p-8 rounded-2xl bg-white border border-[#E4E5DC] shadow-xs"
+              className="p-5 sm:p-6 rounded-2xl bg-white border border-[#E4E5DC] shadow-xs"
             >
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-[#E4E5DC]">
                 <div className="flex items-center gap-3">

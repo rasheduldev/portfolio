@@ -28,9 +28,15 @@ export default function Navbar() {
         setIsScrolled(false)
       }
 
+      // If at bottom of page, activate last section (contact)
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 60) {
+        setActiveSection('contact')
+        return
+      }
+
       // Detect active section on homepage
       const sections = navLinks.map((item) => item.href.replace('#', ''))
-      const scrollPosition = window.scrollY + 140
+      const scrollPosition = window.scrollY + 100
 
       for (let i = sections.length - 1; i >= 0; i--) {
         const sectionId = sections[i]
@@ -84,13 +90,19 @@ export default function Navbar() {
       navigate(`/${href}`)
     } else {
       // On homepage, smoothly scroll to section element
-      const targetEl = document.getElementById(targetId)
-      if (targetEl) {
-        targetEl.scrollIntoView({ behavior: 'smooth' })
-        setActiveSection(targetId)
+      if (targetId === 'home') {
+        window.scrollTo({ top: 0, behavior: 'smooth' })
+        setActiveSection('home')
         window.history.pushState(null, '', href)
       } else {
-        window.scrollTo({ top: 0, behavior: 'smooth' })
+        const targetEl = document.getElementById(targetId)
+        if (targetEl) {
+          targetEl.scrollIntoView({ behavior: 'smooth' })
+          setActiveSection(targetId)
+          window.history.pushState(null, '', href)
+        } else {
+          window.scrollTo({ top: 0, behavior: 'smooth' })
+        }
       }
     }
   }

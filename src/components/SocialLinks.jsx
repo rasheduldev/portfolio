@@ -54,20 +54,20 @@ export default function SocialLinks({
   // 1. Cards Variant (Used in Contact section)
   if (variant === 'cards') {
     return (
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 w-full">
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5 w-full">
         {hasEmail && (
           <a
             href={`mailto:${contactInfo.email}`}
-            className="group p-5 rounded-xl bg-white border border-[#E4E5DC] hover:border-[#244B3B] hover:shadow-xs hover:bg-[#F7F5EF]/60 transition-all duration-200 flex items-start gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#244B3B]"
+            className="group p-4 rounded-xl bg-white border border-[#E4E5DC] hover:border-[#244B3B] hover:shadow-xs hover:bg-[#F7F5EF]/60 transition-all duration-200 flex items-start gap-3.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#244B3B]"
           >
-            <div className="p-2.5 rounded-lg bg-[#E8F0E9] text-[#244B3B] border border-[#E4E5DC] group-hover:scale-105 group-hover:bg-[#244B3B] group-hover:text-white transition-all duration-200 shrink-0">
-              <Mail className="w-5 h-5" />
+            <div className="p-2 rounded-lg bg-[#E8F0E9] text-[#244B3B] border border-[#E4E5DC] group-hover:scale-105 group-hover:bg-[#244B3B] group-hover:text-white transition-all duration-200 shrink-0">
+              <Mail className="w-4 h-4" />
             </div>
             <div className="flex-1 min-w-0">
-              <p className="text-xs font-semibold text-[#788078] uppercase tracking-wider mb-1">
+              <p className="text-[11px] font-semibold text-[#788078] uppercase tracking-wider mb-0.5">
                 Email
               </p>
-              <p className="text-sm font-medium text-[#252D27] group-hover:text-[#244B3B] transition-colors break-all">
+              <p className="text-xs sm:text-sm font-medium text-[#252D27] group-hover:text-[#244B3B] transition-colors break-all">
                 {contactInfo.email}
               </p>
             </div>
@@ -77,16 +77,16 @@ export default function SocialLinks({
         {hasPhone && (
           <a
             href={`tel:${contactInfo.phone}`}
-            className="group p-5 rounded-xl bg-white border border-[#E4E5DC] hover:border-[#244B3B] hover:shadow-xs hover:bg-[#F7F5EF]/60 transition-all duration-200 flex items-start gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#244B3B]"
+            className="group p-4 rounded-xl bg-white border border-[#E4E5DC] hover:border-[#244B3B] hover:shadow-xs hover:bg-[#F7F5EF]/60 transition-all duration-200 flex items-start gap-3.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#244B3B]"
           >
-            <div className="p-2.5 rounded-lg bg-[#E8F0E9] text-[#244B3B] border border-[#E4E5DC] group-hover:scale-105 group-hover:bg-[#244B3B] group-hover:text-white transition-all duration-200 shrink-0">
-              <Phone className="w-5 h-5" />
+            <div className="p-2 rounded-lg bg-[#E8F0E9] text-[#244B3B] border border-[#E4E5DC] group-hover:scale-105 group-hover:bg-[#244B3B] group-hover:text-white transition-all duration-200 shrink-0">
+              <Phone className="w-4 h-4" />
             </div>
             <div className="flex-1 min-w-0">
-              <p className="text-xs font-semibold text-[#788078] uppercase tracking-wider mb-1">
+              <p className="text-[11px] font-semibold text-[#788078] uppercase tracking-wider mb-0.5">
                 Phone
               </p>
-              <p className="text-sm font-medium text-[#252D27] group-hover:text-[#244B3B] transition-colors">
+              <p className="text-xs sm:text-sm font-medium text-[#252D27] group-hover:text-[#244B3B] transition-colors">
                 {contactInfo.phone}
               </p>
             </div>
@@ -102,16 +102,16 @@ export default function SocialLinks({
             }
             target="_blank"
             rel="noopener noreferrer"
-            className="group p-5 rounded-xl bg-white border border-[#E4E5DC] hover:border-[#244B3B] hover:shadow-xs hover:bg-[#F7F5EF]/60 transition-all duration-200 flex items-start gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#244B3B]"
+            className="group p-4 rounded-xl bg-white border border-[#E4E5DC] hover:border-[#244B3B] hover:shadow-xs hover:bg-[#F7F5EF]/60 transition-all duration-200 flex items-start gap-3.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#244B3B]"
           >
-            <div className="p-2.5 rounded-lg bg-[#E8F0E9] text-[#244B3B] border border-[#E4E5DC] group-hover:scale-105 group-hover:bg-[#244B3B] group-hover:text-white transition-all duration-200 shrink-0">
-              <MessageCircle className="w-5 h-5" />
+            <div className="p-2 rounded-lg bg-[#E8F0E9] text-[#244B3B] border border-[#E4E5DC] group-hover:scale-105 group-hover:bg-[#244B3B] group-hover:text-white transition-all duration-200 shrink-0">
+              <MessageCircle className="w-4 h-4" />
             </div>
             <div className="flex-1 min-w-0">
-              <p className="text-xs font-semibold text-[#788078] uppercase tracking-wider mb-1">
+              <p className="text-[11px] font-semibold text-[#788078] uppercase tracking-wider mb-0.5">
                 WhatsApp
               </p>
-              <p className="text-sm font-medium text-[#252D27] group-hover:text-[#244B3B] transition-colors">
+              <p className="text-xs sm:text-sm font-medium text-[#252D27] group-hover:text-[#244B3B] transition-colors">
                 Message on WhatsApp
               </p>
             </div>
@@ -125,19 +125,19 @@ export default function SocialLinks({
             target="_blank"
             rel="noopener noreferrer"
             aria-label={social.ariaLabel || `Visit ${social.name}`}
-            className="group p-5 rounded-xl bg-white border border-[#E4E5DC] hover:border-[#244B3B] hover:shadow-xs hover:bg-[#F7F5EF]/60 transition-all duration-200 flex items-start gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#244B3B]"
+            className="group p-4 rounded-xl bg-white border border-[#E4E5DC] hover:border-[#244B3B] hover:shadow-xs hover:bg-[#F7F5EF]/60 transition-all duration-200 flex items-start gap-3.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#244B3B]"
           >
-            <div className="p-2.5 rounded-lg bg-[#E8F0E9] text-[#244B3B] border border-[#E4E5DC] group-hover:scale-105 group-hover:bg-[#244B3B] group-hover:text-white transition-all duration-200 shrink-0">
+            <div className="p-2 rounded-lg bg-[#E8F0E9] text-[#244B3B] border border-[#E4E5DC] group-hover:scale-105 group-hover:bg-[#244B3B] group-hover:text-white transition-all duration-200 shrink-0">
               {renderIcon(social.name)}
             </div>
             <div className="flex-1 min-w-0">
               <div className="flex items-center justify-between gap-1">
-                <p className="text-xs font-semibold text-[#788078] uppercase tracking-wider mb-1">
+                <p className="text-[11px] font-semibold text-[#788078] uppercase tracking-wider mb-0.5">
                   {social.name}
                 </p>
                 <ExternalLink className="w-3.5 h-3.5 text-[#788078] group-hover:text-[#244B3B] transition-colors" />
               </div>
-              <p className="text-sm font-medium text-[#252D27] group-hover:text-[#244B3B] transition-colors truncate">
+              <p className="text-xs sm:text-sm font-medium text-[#252D27] group-hover:text-[#244B3B] transition-colors truncate">
                 View Profile
               </p>
             </div>

@@ -15,12 +15,16 @@ export default function Home() {
   useEffect(() => {
     if (location.hash) {
       const targetId = location.hash.replace('#', '')
-      const targetElement = document.getElementById(targetId)
-      if (targetElement) {
-        const timeout = setTimeout(() => {
-          targetElement.scrollIntoView({ behavior: 'smooth' })
-        }, 80)
-        return () => clearTimeout(timeout)
+      if (targetId === 'home') {
+        window.scrollTo({ top: 0, behavior: 'smooth' })
+      } else {
+        const targetElement = document.getElementById(targetId)
+        if (targetElement) {
+          const timeout = setTimeout(() => {
+            targetElement.scrollIntoView({ behavior: 'smooth' })
+          }, 80)
+          return () => clearTimeout(timeout)
+        }
       }
     } else {
       // If no hash, ensure scroll position starts at top of page
